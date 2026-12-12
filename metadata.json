@@ -1,0 +1,6 @@
+{
+  "name": "NoteScan AI",
+  "description": "Intelligent multi-page document scanner, perspective correction, AI image enhancement, and PDF creator for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
